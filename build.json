@@ -1,0 +1,108 @@
+{
+  "id": "gemunu-libre",
+  "family": "Gemunu Libre",
+  "scripts": [
+    "Sinh",
+    "Latn"
+  ],
+  "version": "1.101",
+  "channel": "canary",
+  "commit": "b58fa5d627556026da05d141a4cc302be32fca8f",
+  "commit_short": "b58fa5d",
+  "ref_name": "dev",
+  "repository": "mooniak/gemunu-libre-font",
+  "run_url": "https://github.com/mooniak/gemunu-libre-font/actions/runs/47044550804",
+  "actor": "pathumego",
+  "generated_at": "2026-12-03T05:43:32Z",
+  "qa": {
+    "profile": "mooniak",
+    "verdict": "fail",
+    "pass_rate": 73,
+    "counts": {
+      "FAIL": 1,
+      "WARN": 21,
+      "SKIP": 33,
+      "INFO": 13,
+      "PASS": 94
+    },
+    "total_checks": 162
+  },
+  "stage": {
+    "n": 9,
+    "name": "Conjunct layer",
+    "cumulative": 100,
+    "total": 110,
+    "gate_met": true,
+    "kernel_checkable_complete": true,
+    "kernel_complete": null,
+    "unverified_kernel_entries": [
+      "classic-conjuncts",
+      "conjunct-i-forms",
+      "ksha",
+      "rakaransaya",
+      "repaya",
+      "yansaya"
+    ]
+  },
+  "files": [
+    {
+      "path": "fonts/variable/GemunuLibreCANARY[wght].ttf",
+      "format": "ttf",
+      "bytes": 254028,
+      "sha256": "7cd9f71fd140cfa1c7fd3e45a6a4508317184a22f71df7db22f9bf4f530af510",
+      "style": "ExtraLight",
+      "kind": "variable"
+    },
+    {
+      "path": "fonts/webfonts/GemunuLibreCANARY[wght].woff2",
+      "format": "woff2",
+      "bytes": 72736,
+      "sha256": "31d09dd9ac6d98acd551b294fd7d8ab516522a12befd5450022fc6e19f7b4ef5",
+      "style": "ExtraLight",
+      "kind": "variable"
+    }
+  ],
+  "proof_gate": {
+    "stage": 9,
+    "gated": true,
+    "shown": [
+      "classical-texts",
+      "conjuncts",
+      "devanagari-pangram",
+      "display-strings",
+      "indo-arabic-numerals",
+      "kern-pairs",
+      "libreoffice-ui-strings",
+      "marks",
+      "mixed-script",
+      "multiscript",
+      "numerals",
+      "ot-features",
+      "pali-and-sanskrit-words",
+      "prose",
+      "punctuation",
+      "rakar",
+      "shape-groups",
+      "signs-combinations",
+      "sinhala-alphabet",
+      "sinhala-pangram",
+      "spacing_strings",
+      "structured-texts",
+      "tamil-pangram",
+      "test-texts-stages",
+      "latin-alphabet",
+      "latin-numerals",
+      "latin-pangram",
+      "latin-kern-pairs",
+      "latin-prose",
+      "latin-waterfall"
+    ],
+    "withheld": [],
+    "missing_for_next": [
+      "ඏ"
+    ],
+    "scripts": [
+      "Latin"
+    ]
+  }
+}
