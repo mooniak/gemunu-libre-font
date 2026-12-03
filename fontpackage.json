@@ -4,10 +4,7 @@
   "type": "family",
   "designer": [
     "Pushpananda Ekanayake",
-    "Sol Matas",
-    "Kosala Senevirathne",
-    "Pathum Egodawatta",
-    "Ayantha Randika"
+    "Sol Matas"
   ],
   "scripts": [
     "Sinh",
@@ -16,6 +13,7 @@
   "description": "A Unicode-compliant revival of the popular FM Gemunu typeface, with a squarish, smooth design available in seven weights from Extra Light to Extra Bold.",
   "license": "OFL-1.1",
   "tier": "free",
+  "maturity": "stable",
   "google_fonts": true,
   "channels": [
     "canary",
@@ -46,21 +44,6 @@
       "name": "Sol Matas",
       "email": "solmatas@gmail.com",
       "url": "https://www.solmatas.com/"
-    },
-    {
-      "name": "Kosala Senevirathne",
-      "email": "",
-      "url": ""
-    },
-    {
-      "name": "Pathum Egodawatta",
-      "email": "pathum@mooniak.com",
-      "url": "https://pathumego.com/"
-    },
-    {
-      "name": "Ayantha Randika",
-      "email": "",
-      "url": ""
     }
   ],
   "maintenance": {

@@ -979,7 +979,7 @@ Tag = wght;
 }
 );
 date = "2021-06-14 12:04:26 +0000";
-designer = "Puspanada Ekanayake, Sola Matas, Pathum Egodawatta, Kosala Senevirathne";
+designer = "Pushpananda Ekanayake, Sol Matas";
 designerURL = "http://www.mooniak.com/";
 disablesNiceNames = 1;
 familyName = "Gemunu Libre";
@@ -1027,7 +1027,7 @@ code = "  pos touch-sinh <0 0 -110 0>;\012";
 name = dist;
 },
 {
-code = "  featureNames {\012    name \"Sinhala Da-form subs\";\012    name 1 \"Sinhala Da-form subs\";\012	};\012    lookup sin_da_subscripts;";
+code = "  featureNames {\012    name \"Sinhala Da-form subs\";\012	};\012    lookup sin_da_subscripts;";
 name = ss01;
 },
 {
@@ -1059,6 +1059,10 @@ ascender = 845;
 capHeight = 0;
 custom = Extra;
 customParameters = (
+{
+name = "Master Name";
+value = ExtraLight;
+},
 {
 name = typoAscender;
 value = 884;
@@ -123484,5 +123488,5 @@ zwnj = uni200C;
 UFOFormat = 2;
 };
 versionMajor = 1;
-versionMinor = 100;
+versionMinor = 101;
 }

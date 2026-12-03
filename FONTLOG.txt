@@ -10,6 +10,16 @@ Please see https://github.com/mooniak/gemunu-libre-font for documentation,develo
 ChangeLog
 ----------
 
+3 December 2026 (mooniak) Gemunu Libre v1.101
+
+- Glyph names changed to the LankaGlyphset convention
+- Glyph order now follows Abhaya Libre
+- Removed a duplicate no-break space glyph
+- ExtraLight, the default instance, is named correctly in current builds
+- Removed Macintosh platform name records
+- The vowel sign ෝ now shows its al-lakuna (v1.100 drew it like ො)
+
+
 29 June 2021 (mooniak) Gemunu Libre v1.100
 
 - Now released as a single variable font file
